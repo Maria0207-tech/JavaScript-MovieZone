@@ -1,0 +1,62 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}
+.container{
+    padding-bottom: 50px;
+    
+}
+.image{
+    height: 280px;
+    width: 200px;
+    border-radius: 15px;
+    border: 2px solid blue;
+}
+.outerDiv{
+border:2px solid black; 
+margin:10px;
+justify-content: center;
+width:auto; 
+align-items: center;
+height:auto; 
+
+padding:100px; 
+border-radius:15px; 
+background-color: grey;
+}
+button{
+    font-weight: bold !important;
+}
+.dom_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    margin-top: 2.5rem;
+}
+
+.innerDiv{
+    text-align: center;
+    margin-top: 10px;
+    display: flex;
+    position: relative;
+    width: 350px;
+    height: 350px;
+    justify-content: center;
+    overflow: hidden;
+    transition: 0.7s ease;
+}
+.innerDiv img{
+    transition: transform 0.7s ease;
+    transform: translateZ(0px);
+}
+
+.innerDiv:hover{
+    transform:scale(1.2) translateZ(10px);
+}
